@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+
+        body{
+            text-align: center;
+            background-image: url(MoMo.jpg);
+            background-size: fill;
+        }
+        h1{
+            font-size: 60px;
+            color: deeppink;
+        }
+
+        button{
+            float: right;
+            width: 150px;
+            padding: 7px;
+            background: black;
+            border: none;
+            border-radius: 15px;
+        }
+
+        a{
+            text-decoration: none;
+            color: white;
+            font-size: 20px;
+        }
+    </style>
+</head>
+<body>
+    
+    <h1> 
+        <marquee behavior="alternate" direction="right"> 
+            Welcome to MTN Mobile Money Transactions 
+        </marquee> 
+    </h1>
+    <br>
+    <button onclick="document.getElementById('MTN').innerHTML = Home();" title="click to access MTN MoMo Services"> 
+        <a href="#">
+            MTN MoMo
+        </a> 
+    </button>
+    <p id="MTN"></p>
+
+    <script src="index.js"></script>
+</body>
+</html>
